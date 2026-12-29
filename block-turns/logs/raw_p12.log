@@ -1,0 +1,12 @@
+s1p_metric rawcheck: BTM, goal BTM, 63 unit moves, 2 threads, memory cap 6.50 GB, data work/d/stage1p_btm
+class BFS (63 unit moves, 192 maps):
+  d=0 classes 4 raw 72
+  d=1 classes 12 raw 336
+  d=2 classes 107 raw 9972
+  d=3 classes 1497 raw 226572
+  plain BFS d=0 raw 72   class BFS raw 72   AGREE
+  plain BFS d=1 raw 336   class BFS raw 336   AGREE  (0s, 0.02 GB)
+  plain BFS d=2 raw 9972   class BFS raw 9972   AGREE  (0s, 0.02 GB)
+  plain BFS d=3 raw 226572   class BFS raw 226572   AGREE  (0s, 0.02 GB)
+plain BFS (63 moves, BTM costs) agrees with the class BFS (63 unit moves) at depths 0..3
+done (0s, peak footprint now 0.02 GB)

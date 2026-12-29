@@ -1,0 +1,5 @@
+table: 30472 column classes, 103600851178 reached (S, column) pairs, 0 s
+table: 30472 column classes, 6337444116 reached (S, column) pairs, 1 s
+  57 of 185: 57 cert, 0 fail, 0 open, 22 s
+thread-s: words 0, unions 86, searches 113 (185)
+RESULT T=6+8 classes 145000..145185: 185 certified, 0 fail, 0 open; mean words used 32.0 (max 32) of 4968 available; 0.348 s wall per class, 66 s

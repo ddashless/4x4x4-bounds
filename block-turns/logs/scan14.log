@@ -1,0 +1,19 @@
+scan2 BTM scan: stages 1+2 <= 14; route 0 ours T1 <= -1; route 1 p12 p12/le7; route 2 zg zg8/le6 good good8.bits; route 3 zg zg7/le7 good good7.bits; 4 threads
+loaded 3 snapshots; candidates expected 6553326786 classes (raw 1258174649832)  (3s, 2.72 GB)
+scanned the 0 listed classes
+  candidates                              26000111 classes  raw        4991565312
+  A covered                                      0 classes  raw                 0
+  B for all 70 splits (A fails)           24169045 classes  raw        4640058144
+  C for all 70 splits (A, B fail)          1685881 classes  raw         323639616
+  UNCOVERED                                 145185 classes  raw          27867552
+  uncovered without switching             26000111 classes  raw        4991565312
+  uncovered without route 0                      0 classes  raw                 0
+  uncovered without route 1                      0 classes  raw                 0
+  uncovered without route 2                      0 classes  raw                 0
+  uncovered without route 3                      0 classes  raw                 0
+  A covered first by route 0 (ours): 0 classes
+  A covered first by route 1 (p12/p12/le7): 0 classes
+  A covered first by route 2 (zg/zg8/le6): 0 classes
+  A covered first by route 3 (zg/zg7/le7): 0 classes
+UNCOVERED BTM stages 1+2 <= 14: 145185 classes, raw 27867552 = 0.002103% of all 1325171647800 raw stage-1' states
+wrote work/d/scan/unc14.bin (145185 classes)  (46s, 2.73 GB)

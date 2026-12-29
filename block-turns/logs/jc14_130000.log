@@ -1,0 +1,39 @@
+table: 30472 column classes, 103600851178 reached (S, column) pairs, 0 s
+table: 30472 column classes, 6337444116 reached (S, column) pairs, 1 s
+  83 of 5000: 83 cert, 0 fail, 0 open, 21 s
+  376 of 5000: 376 cert, 0 fail, 0 open, 82 s
+  529 of 5000: 529 cert, 0 fail, 0 open, 142 s
+  685 of 5000: 685 cert, 0 fail, 0 open, 202 s
+  854 of 5000: 854 cert, 0 fail, 0 open, 263 s
+  1161 of 5000: 1161 cert, 0 fail, 0 open, 323 s
+  1313 of 5000: 1313 cert, 0 fail, 0 open, 384 s
+  1405 of 5000: 1405 cert, 0 fail, 0 open, 444 s
+  1512 of 5000: 1512 cert, 0 fail, 0 open, 504 s
+  1623 of 5000: 1623 cert, 0 fail, 0 open, 565 s
+  1740 of 5000: 1740 cert, 0 fail, 0 open, 625 s
+  1859 of 5000: 1859 cert, 0 fail, 0 open, 685 s
+  1986 of 5000: 1986 cert, 0 fail, 0 open, 745 s
+  2110 of 5000: 2110 cert, 0 fail, 0 open, 805 s
+  2221 of 5000: 2221 cert, 0 fail, 0 open, 866 s
+  2335 of 5000: 2335 cert, 0 fail, 0 open, 928 s
+  2452 of 5000: 2452 cert, 0 fail, 0 open, 989 s
+  2571 of 5000: 2571 cert, 0 fail, 0 open, 1050 s
+  2687 of 5000: 2687 cert, 0 fail, 0 open, 1111 s
+  2802 of 5000: 2802 cert, 0 fail, 0 open, 1171 s
+  2911 of 5000: 2911 cert, 0 fail, 0 open, 1231 s
+  3022 of 5000: 3022 cert, 0 fail, 0 open, 1292 s
+  3133 of 5000: 3133 cert, 0 fail, 0 open, 1352 s
+  3240 of 5000: 3240 cert, 0 fail, 0 open, 1413 s
+  3358 of 5000: 3358 cert, 0 fail, 0 open, 1474 s
+  3477 of 5000: 3477 cert, 0 fail, 0 open, 1534 s
+  3595 of 5000: 3595 cert, 0 fail, 0 open, 1596 s
+  3757 of 5000: 3757 cert, 0 fail, 0 open, 1656 s
+  3931 of 5000: 3931 cert, 0 fail, 0 open, 1716 s
+  4103 of 5000: 4103 cert, 0 fail, 0 open, 1776 s
+  4284 of 5000: 4284 cert, 0 fail, 0 open, 1837 s
+  4463 of 5000: 4463 cert, 0 fail, 0 open, 1897 s
+  4634 of 5000: 4634 cert, 0 fail, 0 open, 1957 s
+  4798 of 5000: 4798 cert, 0 fail, 0 open, 2017 s
+  4971 of 5000: 4971 cert, 0 fail, 0 open, 2078 s
+thread-s: words 6, unions 2773, searches 3714 (5006)
+RESULT T=6+8 classes 130000..135000: 5000 certified, 0 fail, 0 open; mean words used 32.0 (max 40) of 4995 available; 0.417 s wall per class, 2088 s

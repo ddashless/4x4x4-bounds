@@ -1,0 +1,4 @@
+scan2 BTM check: stages 1+2 <= 14; route 0 ours T1 <= -1; route 1 p12 p12/le7; route 2 zg zg8/le6 good work/d/good8.bits; route 3 zg zg7/le7 good work/d/good7.bits; 2 threads
+pair A onto an axis (BTM), layers over 8-sets: 3 6 210 3576 49326 334302 340776 7272
+check: 4000 classes (2000 from the list of 145185)  (420s, 1.37 GB)
+CHECK PASSED: 4000 classes, 2000 covered and 2000 uncovered by IDA*; mismatches 0  (593s, 1.37 GB)

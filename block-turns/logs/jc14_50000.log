@@ -1,0 +1,20 @@
+table: 30472 column classes, 103600851178 reached (S, column) pairs, 0 s
+table: 30472 column classes, 6337444116 reached (S, column) pairs, 1 s
+  95 of 5000: 95 cert, 0 fail, 0 open, 21 s
+  385 of 5000: 385 cert, 0 fail, 0 open, 81 s
+  696 of 5000: 696 cert, 0 fail, 0 open, 142 s
+  1006 of 5000: 1006 cert, 0 fail, 0 open, 202 s
+  1279 of 5000: 1279 cert, 0 fail, 0 open, 262 s
+  1615 of 5000: 1615 cert, 0 fail, 0 open, 322 s
+  1937 of 5000: 1937 cert, 0 fail, 0 open, 382 s
+  2270 of 5000: 2270 cert, 0 fail, 0 open, 442 s
+  2597 of 5000: 2597 cert, 0 fail, 0 open, 502 s
+  2927 of 5000: 2927 cert, 0 fail, 0 open, 563 s
+  3275 of 5000: 3275 cert, 0 fail, 0 open, 623 s
+  3614 of 5000: 3614 cert, 0 fail, 0 open, 683 s
+  3953 of 5000: 3953 cert, 0 fail, 0 open, 743 s
+  4271 of 5000: 4271 cert, 0 fail, 0 open, 803 s
+  4594 of 5000: 4594 cert, 0 fail, 0 open, 863 s
+  4928 of 5000: 4928 cert, 0 fail, 0 open, 923 s
+thread-s: words 2, unions 1243, searches 1703 (5011)
+RESULT T=6+8 classes 50000..55000: 5000 certified, 0 fail, 0 open; mean words used 32.0 (max 41) of 4936 available; 0.188 s wall per class, 939 s

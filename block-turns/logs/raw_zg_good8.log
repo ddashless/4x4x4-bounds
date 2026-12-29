@@ -1,0 +1,11 @@
+zg goal: good8.bits, 315612 good entries (8-of-16 x 4-of-8 x parity)
+s1p_metric rawcheck: BTM, goal BTM_zg, 63 unit moves, 2 threads, memory cap 6.50 GB, data work/d/stage1p_btm_zg
+class BFS (63 unit moves, 192 maps):
+  d=0 classes 6125 raw 946836
+  d=1 classes 30281 raw 5398452
+  d=2 classes 687621 raw 130846056
+  d=3 classes 13733574 raw 2630421240
+  plain BFS d=0 raw 946836   class BFS raw 946836   AGREE
+  plain BFS d=1 raw 5398452   class BFS raw 5398452   AGREE  (14s, 0.22 GB)
+  plain BFS d=2 raw 130846056   class BFS raw 130846056   AGREE  (62s, 2.27 GB)
+FATAL: memory footprint 6.61 GB exceeds the cap 6.50 GB

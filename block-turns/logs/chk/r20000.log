@@ -1,0 +1,54 @@
+move permutations match a real 4x4x4 cube
+65 block turns keep the special colours on an axis
+backward ball, 4 moves: 324042 states up to rotation
+class 20002 ok, 272945 nodes
+class 20102 ok, 793217 nodes
+class 20203 ok, 608996 nodes
+class 20299 ok, 2113443 nodes
+class 20401 ok, 1059817 nodes
+class 20501 ok, 698113 nodes
+class 20601 ok, 1396285 nodes
+class 20700 ok, 1203795 nodes
+class 20800 ok, 1797025 nodes
+class 20901 ok, 738730 nodes
+class 21000 ok, 1932135 nodes
+class 21102 ok, 1454304 nodes
+class 21202 ok, 957575 nodes
+class 21300 ok, 1705666 nodes
+class 21400 ok, 1694592 nodes
+class 21500 ok, 1818807 nodes
+class 21601 ok, 917698 nodes
+class 21697 ok, 7282201 nodes
+class 21799 ok, 1223884 nodes
+class 21899 ok, 1951474 nodes
+class 22001 ok, 1594517 nodes
+class 22099 ok, 2039868 nodes
+class 22201 ok, 871827 nodes
+class 22301 ok, 1138257 nodes
+class 22401 ok, 807887 nodes
+class 22500 ok, 2491557 nodes
+class 22601 ok, 871121 nodes
+class 22700 ok, 1053526 nodes
+class 22801 ok, 864146 nodes
+class 22900 ok, 1181834 nodes
+class 23001 ok, 760378 nodes
+class 23101 ok, 825332 nodes
+class 23200 ok, 2093318 nodes
+class 23299 ok, 4184497 nodes
+class 23399 ok, 2553283 nodes
+class 23497 ok, 2637282 nodes
+class 23601 ok, 1634249 nodes
+class 23700 ok, 767282 nodes
+class 23801 ok, 802651 nodes
+class 23900 ok, 836918 nodes
+class 24000 ok, 3415680 nodes
+class 24101 ok, 801155 nodes
+class 24200 ok, 2058436 nodes
+class 24299 ok, 2815526 nodes
+class 24400 ok, 978457 nodes
+class 24501 ok, 2456358 nodes
+class 24601 ok, 1663804 nodes
+class 24703 ok, 1031321 nodes
+class 24801 ok, 290205 nodes
+class 24901 ok, 902140 nodes
+RESULT: 50 certificates: own search finds no bad pairing (mean 1584931 nodes, max 7282201); 2 planted bad pairings found; 100 routes replayed within 14 moves (fewest reached labellings seen 652 of 2048)

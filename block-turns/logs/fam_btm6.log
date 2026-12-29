@@ -1,0 +1,82 @@
+BTM, k = 6: goal set G' has 144 states (merge12's 72 and their complements); 192 symmetries  (0.4s)
+  layer 0: 8 classes (8 with centres in target)   [1s, 0.23 GB, hash load 0.00]
+  layer 1: 36 classes (10 with centres in target)   [1s, 0.23 GB, hash load 0.00]
+  layer 2: 342 classes (36 with centres in target)   [1s, 0.23 GB, hash load 0.00]
+  layer 3: 6896 classes (278 with centres in target)   [1s, 0.23 GB, hash load 0.00]
+  layer 4: 202518 classes (1655 with centres in target)   [1s, 0.23 GB, hash load 0.01]
+  layer 5 (on the fly, from layer 4 by cost-1 moves): 10484186 states visited, 36938 with centres in target; 1766078 of their cost-1 children (layer <= 6) with centres in target   [4s]
+
+Family F_5 (wing sets per column; a cut = a wing set up to complement):
+  per column: min 20, max 54248 wing sets  (0.001% - 2.006% of 2,704,156)
+  par = 0 columns: min 30820, max 54248 wing sets (1.140% - 2.006%)
+  par = 1 columns: min 20, max 20 wing sets (0.001% - 0.001%)
+  b = U/D, par = 0: intersection over the 12 patterns 20120 wing sets = 10060 cuts; union 104224
+  b = U/D, par = 1: intersection over the 12 patterns 20 wing sets = 10 cuts; union 20
+  b = R/L, par = 0: intersection over the 12 patterns 20120 wing sets = 10060 cuts; union 104224
+  b = R/L, par = 1: intersection over the 12 patterns 20 wing sets = 10 cuts; union 20
+  par = 0: intersection over its 24 columns (12 patterns x 2 b) 20120 wing sets = 10060 cuts
+  par = 1: intersection over its 24 columns (12 patterns x 2 b) 20 wing sets = 10 cuts
+  fewest unreached wing sets in a column: 2649908 (the pigeonhole test needs < 2,048)
+
+Family F_6 (wing sets per column; a cut = a wing set up to complement):
+  per column: min 228, max 515728 wing sets  (0.008% - 19.072% of 2,704,156)
+  par = 0 columns: min 306508, max 515728 wing sets (11.335% - 19.072%)
+  par = 1 columns: min 228, max 964 wing sets (0.008% - 0.036%)
+  b = U/D, par = 0: intersection over the 12 patterns 195172 wing sets = 97586 cuts; union 764088
+  b = U/D, par = 1: intersection over the 12 patterns 228 wing sets = 114 cuts; union 964
+  b = R/L, par = 0: intersection over the 12 patterns 195172 wing sets = 97586 cuts; union 764088
+  b = R/L, par = 1: intersection over the 12 patterns 228 wing sets = 114 cuts; union 964
+  par = 0: intersection over its 24 columns (12 patterns x 2 b) 195172 wing sets = 97586 cuts
+  par = 1: intersection over its 24 columns (12 patterns x 2 b) 228 wing sets = 114 cuts
+  fewest unreached wing sets in a column: 2188428 (the pigeonhole test needs < 2,048)
+(4s, 0.23 GB)
+
+famtable BTM K=6: column orbits under the 64 maps keeping F/B:
+  orbit  0: 0f0000/UD/p0 0f0000/RL/p0 f00000/UD/p0 f00000/RL/p0
+  orbit  1: 0f0000/UD/p1 0f0000/RL/p1 f00000/UD/p1 f00000/RL/p1
+  orbit  4: 330000/UD/p0 330000/RL/p0 550000/UD/p0 550000/RL/p0 aa0000/UD/p0 aa0000/RL/p0 cc0000/UD/p0 cc0000/RL/p0
+  orbit  5: 330000/UD/p1 330000/RL/p1 550000/UD/p1 550000/RL/p1 aa0000/UD/p1 aa0000/RL/p1 cc0000/UD/p1 cc0000/RL/p1
+  orbit  8: 3c0000/UD/p0 3c0000/RL/p0 5a0000/UD/p0 5a0000/RL/p0 a50000/UD/p0 a50000/RL/p0 c30000/UD/p0 c30000/RL/p0
+  orbit  9: 3c0000/UD/p1 3c0000/RL/p1 5a0000/UD/p1 5a0000/RL/p1 a50000/UD/p1 a50000/RL/p1 c30000/UD/p1 c30000/RL/p1
+  orbit 20: 660000/UD/p0 660000/RL/p0 990000/UD/p0 990000/RL/p0
+  orbit 21: 660000/UD/p1 660000/RL/p1 990000/UD/p1 990000/RL/p1
+
+B_5 (BTM), 7 distinct bitmaps, search limit 60 s each:
+  orbit  0 (0f0000/UD/p0): FAILS (bad matching, re-counted)
+      group 0f0000/UD/p0: 38896 wing sets, FAILS (bad matching, re-counted), 0.0 s, 24 nodes, matching 0-12 1-13 2-14 3-15 4-16 5-22 6-23 7-17 8-20 9-21 10-18 11-19
+  orbit  1 (0f0000/UD/p1): FAILS (bad matching, re-counted)
+      group 0f0000/UD/p1: 20 wing sets, FAILS (bad matching, re-counted), 0.0 s, 13 nodes, matching 0-12 1-13 2-14 3-15 4-16 5-17 6-18 7-19 8-20 9-22 10-21 11-23
+  orbit  4 (330000/UD/p0): FAILS (bad matching, re-counted)
+      group 330000/UD/p0: 30820 wing sets, FAILS (bad matching, re-counted), 0.0 s, 36 nodes, matching 0-12 1-13 2-14 3-16 4-18 5-23 6-19 7-22 8-20 9-17 10-15 11-21
+      group 550000/UD/p0: 30820 wing sets, FAILS (bad matching, re-counted), 0.0 s, 35 nodes, matching 0-12 1-13 2-14 3-15 4-16 5-21 6-23 7-18 8-19 9-17 10-22 11-20
+  orbit  5 (330000/UD/p1): FAILS (bad matching, re-counted)
+  orbit  8 (3c0000/UD/p0): FAILS (bad matching, re-counted)
+      group 3c0000/UD/p0: 36896 wing sets, FAILS (bad matching, re-counted), 0.0 s, 26 nodes, matching 0-12 1-13 2-14 3-15 4-16 5-23 6-20 7-17 8-18 9-22 10-21 11-19
+      group 5a0000/UD/p0: 36896 wing sets, FAILS (bad matching, re-counted), 0.0 s, 16 nodes, matching 0-12 1-14 2-16 3-18 4-22 5-20 6-23 7-17 8-13 9-19 10-15 11-21
+  orbit  9 (3c0000/UD/p1): FAILS (bad matching, re-counted)
+  orbit 20 (660000/UD/p0): FAILS (bad matching, re-counted)
+      group 660000/UD/p0: 54248 wing sets, FAILS (bad matching, re-counted), 0.0 s, 1290 nodes, matching 0-12 1-13 2-15 3-21 4-18 5-16 6-17 7-22 8-14 9-20 10-19 11-23
+  orbit 21 (660000/UD/p1): FAILS (bad matching, re-counted)
+  B_5 summary (BTM): of 48 columns 0 hold, 48 fail, 0 undecided
+
+B_6 (BTM), 10 distinct bitmaps, search limit 60 s each:
+  orbit  0 (0f0000/UD/p0): UNDECIDED (time limit)
+      group 0f0000/UD/p0: 306508 wing sets, UNDECIDED (time limit), 60.0 s, 52690944 nodes
+  orbit  1 (0f0000/UD/p1): FAILS (bad matching, re-counted)
+      group 0f0000/UD/p1: 964 wing sets, FAILS (bad matching, re-counted), 0.0 s, 13 nodes, matching 0-11 1-14 2-15 3-16 4-17 5-18 6-19 7-20 8-21 9-22 10-23 12-13
+  orbit  4 (330000/UD/p0): FAILS (bad matching, re-counted)
+      group 330000/UD/p0: 329864 wing sets, FAILS (bad matching, re-counted), 5.7 s, 4459915 nodes, matching 0-7 1-6 2-20 3-21 4-18 5-19 8-14 9-15 10-12 11-13 16-17 22-23
+      group 550000/UD/p0: 329864 wing sets, FAILS (bad matching, re-counted), 3.9 s, 2690974 nodes, matching 0-22 1-7 2-19 3-18 4-21 5-20 6-16 8-14 9-15 10-12 11-13 17-23
+  orbit  5 (330000/UD/p1): FAILS (bad matching, re-counted)
+      group 330000/UD/p1: 228 wing sets, FAILS (bad matching, re-counted), 0.0 s, 13 nodes, matching 0-11 1-14 2-15 3-16 4-17 5-18 6-19 7-20 8-21 9-22 10-23 12-13
+  orbit  8 (3c0000/UD/p0): FAILS (bad matching, re-counted)
+      group 3c0000/UD/p0: 312884 wing sets, FAILS (bad matching, re-counted), 7.5 s, 5977080 nodes, matching 0-22 1-16 2-19 3-18 4-5 6-23 7-17 8-14 9-12 10-15 11-13 20-21
+      group 5a0000/UD/p0: 312884 wing sets, FAILS (bad matching, re-counted), 4.5 s, 3693471 nodes, matching 0-7 1-23 2-5 3-20 4-19 6-16 8-11 9-15 10-12 13-14 17-22 18-21
+  orbit  9 (3c0000/UD/p1): FAILS (bad matching, re-counted)
+      group 3c0000/UD/p1: 580 wing sets, FAILS (bad matching, re-counted), 0.0 s, 13 nodes, matching 0-11 1-14 2-15 3-16 4-17 5-18 6-19 7-20 8-21 9-22 10-23 12-13
+      group 5a0000/UD/p1: 580 wing sets, FAILS (bad matching, re-counted), 0.0 s, 13 nodes, matching 0-11 1-14 2-15 3-16 4-17 5-18 6-19 7-20 8-21 9-22 10-23 12-13
+  orbit 20 (660000/UD/p0): FAILS (bad matching, re-counted)
+      group 660000/UD/p0: 515728 wing sets, FAILS (bad matching, re-counted), 8.3 s, 8162071 nodes, matching 0-17 1-6 2-5 3-18 4-21 7-22 8-11 9-12 10-15 13-14 16-23 19-20
+  orbit 21 (660000/UD/p1): FAILS (bad matching, re-counted)
+  B_6 summary (BTM): of 48 columns 0 hold, 44 fail, 4 undecided
+done (64s, 0.05 GB)

@@ -1,0 +1,6 @@
+move permutations match a real 4x4x4 cube
+65 block turns keep the special colours on an axis
+backward ball, 4 moves: 324042 states up to rotation
+class 145001 ok, 11936 nodes
+class 145099 ok, 1066929 nodes
+RESULT: 2 certificates: own search finds no bad pairing (mean 1443300 nodes, max 2072466); 2 planted bad pairings found; 4 routes replayed within 14 moves (fewest reached labellings seen 900 of 2048)

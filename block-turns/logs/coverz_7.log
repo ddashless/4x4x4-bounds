@@ -1,0 +1,16 @@
+BTM ext47 depth 7: 30472 column classes, 0 already in s2btm/classes_7.txt, 30472 to do; shares 69.5343% .. 0.0000%; node limit 2e+07 per class, deadline 900 s, 3 threads
+   38 of 30472 classes: 36 covered, 2 bad, 0 undecided; share now 20.0925%  (61 s, 4.91 GB)
+   63 of 30472 classes: 57 covered, 6 bad, 0 undecided; share now 18.2253%  (122 s, 4.91 GB)
+   82 of 30472 classes: 75 covered, 7 bad, 0 undecided; share now 16.7145%  (183 s, 4.91 GB)
+   102 of 30472 classes: 91 covered, 11 bad, 0 undecided; share now 16.0437%  (248 s, 4.91 GB)
+   120 of 30472 classes: 105 covered, 15 bad, 0 undecided; share now 14.9602%  (309 s, 4.91 GB)
+   135 of 30472 classes: 118 covered, 17 bad, 0 undecided; share now 14.5498%  (370 s, 4.91 GB)
+   148 of 30472 classes: 130 covered, 18 bad, 0 undecided; share now 14.3396%  (432 s, 4.91 GB)
+   160 of 30472 classes: 138 covered, 22 bad, 0 undecided; share now 14.0404%  (492 s, 4.91 GB)
+   175 of 30472 classes: 149 covered, 26 bad, 0 undecided; share now 13.5176%  (553 s, 4.91 GB)
+   185 of 30472 classes: 158 covered, 27 bad, 0 undecided; share now 13.2350%  (615 s, 4.91 GB)
+   206 of 30472 classes: 168 covered, 38 bad, 0 undecided; share now 12.8828%  (684 s, 4.91 GB)
+   221 of 30472 classes: 179 covered, 41 bad, 1 undecided; share now 12.5920%  (745 s, 4.91 GB)
+   234 of 30472 classes: 186 covered, 43 bad, 5 undecided; share now 12.1039%  (816 s, 4.91 GB)
+   252 of 30472 classes: 191 covered, 53 bad, 8 undecided; share now 11.5626%  (876 s, 4.91 GB)
+RESULT BTM ext47 depth 7 (this run): 193 covered, 55 bad, 12 undecided, 30212 not started (deadline) | 900 s, peak 4.91 GB

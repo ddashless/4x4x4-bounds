@@ -1,0 +1,13 @@
+zg goal: good7.bits, 6616 good entries (8-of-16 x 4-of-8 x parity)
+s1p_metric rawcheck: BTM, goal BTM_zg, 63 unit moves, 2 threads, memory cap 6.50 GB, data work/d/stage1p_btm_zg
+class BFS (63 unit moves, 192 maps):
+  d=0 classes 193 raw 19848
+  d=1 classes 1328 raw 178656
+  d=2 classes 24156 raw 4355916
+  d=3 classes 515227 raw 97563348
+  plain BFS d=0 raw 19848   class BFS raw 19848   AGREE
+  plain BFS d=1 raw 178656   class BFS raw 178656   AGREE  (1s, 0.06 GB)
+  plain BFS d=2 raw 4355916   class BFS raw 4355916   AGREE  (2s, 0.17 GB)
+  plain BFS d=3 raw 97563348   class BFS raw 97563348   AGREE  (85s, 0.16 GB)
+plain BFS (63 moves, BTM costs) agrees with the class BFS (63 unit moves) at depths 0..3
+done (85s, peak footprint now 0.09 GB)

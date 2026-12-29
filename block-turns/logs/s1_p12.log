@@ -1,0 +1,38 @@
+s1p_metric build: BTM, goal BTM, 63 unit moves, 2 threads, memory cap 6.50 GB, data p12
+canonical slots 6902491710 (expected 6902491710, Burnside), orbit-size sum 1325171647800 (expected 1325171647800); rows with non-trivial stabiliser 500 of 15582
+class BFS to depth 5 for the cross-check (14s)
+table: 15582 rows x 450450 slots (14077 words per row), 1.755 GB; goal BTM (72 raw states); snapshot after layer 7; record layers >= 10
+d= 1  classes           12  raw              336  (forward pass 0s, total 15s, 1.79 GB)
+      = class BFS layer 1
+d= 2  classes          107  raw             9972  (forward pass 0s, total 15s, 1.79 GB)
+      = class BFS layer 2
+d= 3  classes         1497  raw           226572  (forward pass 0s, total 16s, 1.79 GB)
+      = class BFS layer 3
+d= 4  classes        30808  raw          5605968  (forward pass 0s, total 16s, 1.79 GB)
+      = class BFS layer 4
+d= 5  classes       713511  raw        135294012  (forward pass 1s, total 17s, 1.79 GB)
+      = class BFS layer 5
+d= 6  classes     16523281  raw       3163901772  (forward pass 2s, total 19s, 1.79 GB)
+d= 7  classes    331895704  raw      63691959264  (forward pass 24s, total 43s, 1.79 GB)
+      snapshot p12/le7.bits: 349164924 classes (raw 66996997968) at distance <= 7; layer sums 349164924 (raw 66996997968)  AGREE  (6s)
+d= 8  classes   3415487644  raw     655724820312  (forward pass 104s, total 152s, 1.80 GB)
+      checkpoint written (1s)
+d= 9  classes   3135725464  raw     602044070832  (backward pass 108s, total 261s, 1.80 GB)
+      checkpoint written (1s)
+d=10  classes      2113678  raw        405758688  (backward pass 6s, total 268s, 1.84 GB)
+      recorded layer_10.bin
+      checkpoint written (1s)
+TOTAL classes 6902491710 (expected 6902491710), raw 1325171647800 (expected 1325171647800), diameter 10
+  d= 0  0.000000% of raw states
+  d= 1  0.000000% of raw states
+  d= 2  0.000001% of raw states
+  d= 3  0.000017% of raw states
+  d= 4  0.000423% of raw states
+  d= 5  0.010210% of raw states
+  d= 6  0.238754% of raw states
+  d= 7  4.806318% of raw states
+  d= 8  49.482255% of raw states
+  d= 9  45.431403% of raw states
+  d=10  0.030619% of raw states
+saved p12/stage1p_BTM.tab and layers.txt (271s)
+done (271s, peak footprint now 1.82 GB)

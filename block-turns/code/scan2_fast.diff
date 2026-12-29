@@ -1,0 +1,19 @@
+140c140,141
+<   const int NMK = 1 + NR;
+---
+>   const bool FAST = getenv("SC_FAST");  // only the final question: which classes does no route cover (no per-route tallies)
+>   const int NMK = FAST ? 1 : 1 + NR;
+143c144
+<   for (int r = 0; r < NR; r++) MK[1 + r] = ALLR & ~(1u << r);
+---
+>   for (int r = 0; r < NR && !FAST; r++) MK[1 + r] = ALLR & ~(1u << r);
+346c347
+<     for (int r = 0; r < NR; r++)
+---
+>     for (int r = 0; r < NR && !FAST; r++)
+359a361
+>           if (FAST) for (int r = 1; r + 1 < NR; r++) z &= ~SN[r].v[row * BPR + wi];
+373c375
+<   if (LIST.empty()) {
+---
+>   if (LIST.empty() && !FAST) {
